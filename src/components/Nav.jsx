@@ -48,8 +48,14 @@ export default function Nav({ onContactClick }) {
             transition={{ duration: 0.8, ease: "easeOut" }}
         >
             <div className="container nav-container">
-                <a href="#home" className="logo" onClick={handleLinkClick}>
-                    AHMAD <span>HASSAN</span>
+                <a 
+                    href="#home" 
+                    className="logo" 
+                    onClick={handleLinkClick} 
+                    aria-label="The Law Nexus — Ahmad Hassan Adv."
+                    title="Ahmad Hassan Adv. — The Law Nexus"
+                >
+                    AHMAD <span>HASSAN</span> <span className="adv-tag">Adv.</span>
                 </a>
                 
                 {/* Desktop Navigation Links */}
@@ -127,12 +133,12 @@ export default function Nav({ onContactClick }) {
                     >
                         <div className="mobile-menu-header">
                             <a href="#home" className="logo" onClick={handleLinkClick}>
-                                AHMAD <span>HASSAN</span>
+                                AHMAD <span>HASSAN</span> <span className="adv-tag">Adv.</span>
                             </a>
                             <div className="mobile-menu-header-actions">
                                 <div 
                                     className="lang-switch lang-switch-mobile" 
-                                    onClick={handleLanguageSwitch}
+                                    onClick={handleLanguageSwitch} 
                                     role="group"
                                 >
                                     <span 

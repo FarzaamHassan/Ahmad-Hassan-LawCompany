@@ -19,7 +19,12 @@ export default function About() {
                         transition={{ duration: 0.8 }}
                     >
                         <div className="image-border-glow"></div>
-                        <img src="/ahmad-hassan-about.jpg" alt="Ahmad Hassan Adv" className="about-image" />
+                        <img 
+                            src="/ahmad-hassan-about.jpg" 
+                            alt="Ahmad Hassan Adv. — Managing Partner at The Law Nexus corporate law chambers in Lahore, Pakistan" 
+                            loading="lazy"
+                            className="about-image" 
+                        />
                         
                         <div className="experience-badge">
                             <div className="badge-content">

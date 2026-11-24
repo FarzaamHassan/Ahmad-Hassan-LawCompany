@@ -1,34 +1,44 @@
 @import "tailwindcss";
 
-/* --- CSS Variables & Theming (White / Light Luxury Executive Theme) --- */
+/* ==========================================================================
+   CSS Variables & Theming: White Luxury Executive Theme (White & Gold)
+   ========================================================================== */
 :root {
+    /* Backgrounds */
     --bg-main: #ffffff;
     --bg-subtle: #f8fafc;
     --bg-card: #ffffff;
-    --bg-dark: #ffffff;
-    --bg-darker: #f8fafc;
+    --bg-card-hover: #ffffff;
+    --bg-dark: #0f172a;
+    --bg-darker: #020617;
     
+    /* Typography */
     --text-primary: #0f172a;
     --text-secondary: #334155;
     --text-muted: #64748b;
+    --text-light-muted: #94a3b8;
     
+    /* Accents (Royal Gold) */
     --accent-gold: #b4832c;
     --accent-gold-hover: #966b1e;
     --accent-gold-light: #fef7ec;
     --accent-blue: #1e3a8a;
     --accent-silver: #475569;
     
-    --glass-bg: rgba(255, 255, 255, 0.9);
+    /* Glass & Borders */
+    --glass-bg: rgba(255, 255, 255, 0.92);
     --glass-border: rgba(226, 232, 240, 0.9);
     --glass-glow: rgba(180, 131, 44, 0.12);
     
+    /* Animation & Transitions */
     --transition-fast: 0.2s ease;
     --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     
+    /* Radii & Elevation */
     --border-radius: 16px;
     --border-radius-lg: 24px;
     --card-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.06), 0 4px 6px -2px rgba(15, 23, 42, 0.02);
-    --card-shadow-hover: 0 20px 40px -8px rgba(180, 131, 44, 0.12), 0 8px 16px -4px rgba(15, 23, 42, 0.04);
+    --card-shadow-hover: 0 20px 40px -8px rgba(180, 131, 44, 0.14), 0 8px 16px -4px rgba(15, 23, 42, 0.04);
 }
 
 /* --- Reset & Base Styles --- */
@@ -41,12 +51,12 @@
 html {
     scroll-behavior: smooth;
     font-size: 16px;
-    background-color: #ffffff;
+    background-color: var(--bg-main);
 }
 
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    background-color: #ffffff;
+    background-color: var(--bg-main);
     background-image: 
         radial-gradient(circle at 10% 10%, rgba(180, 131, 44, 0.04) 0%, transparent 45%),
         radial-gradient(circle at 90% 90%, rgba(30, 58, 138, 0.03) 0%, transparent 45%),
@@ -121,7 +131,7 @@ img {
 }
 
 .glass-card {
-    background: #ffffff;
+    background: var(--bg-card);
     border: 1px solid var(--glass-border);
     border-radius: var(--border-radius);
     box-shadow: var(--card-shadow);
@@ -132,11 +142,11 @@ img {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0.75rem 2rem;
+    padding: 0.8rem 2.2rem;
     border-radius: 50px;
     font-weight: 700;
     font-size: 0.9rem;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.4px;
     cursor: pointer;
     transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     border: none;
@@ -164,7 +174,7 @@ img {
 .btn-outline {
     background: #ffffff;
     color: var(--text-primary);
-    border: 1px solid #cbd5e1;
+    border: 1.5px solid #cbd5e1;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
@@ -196,7 +206,7 @@ img {
     z-index: 1000;
     padding: 1.25rem 0;
     transition: var(--transition-smooth);
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.88);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid rgba(226, 232, 240, 0.8);
@@ -204,8 +214,8 @@ img {
 
 .navbar.scrolled {
     padding: 0.85rem 0;
-    background: rgba(255, 255, 255, 0.95);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
 }
 
 .nav-container {
@@ -218,7 +228,7 @@ img {
     font-size: 1.25rem;
     font-weight: 800;
     letter-spacing: 1.5px;
-    color: #0f172a;
+    color: var(--text-primary);
 }
 
 .logo span {
@@ -759,7 +769,7 @@ img {
     overflow-y: auto;
     padding: 40px;
     position: relative;
-    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
     color: #0f172a;
 }
 

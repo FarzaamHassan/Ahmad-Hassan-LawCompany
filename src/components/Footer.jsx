@@ -38,7 +38,7 @@ export default function Footer({ onContactClick }) {
                         </span>
                         <h2>{t('footer-title')}</h2>
                         <p className="footer-cta-sub">
-                            {t('footer-subtitle') || 'Partner with Ahmad Hassan Adv. for strategic corporate legal advisory, regulatory licensing, and cross-border transactions.'}
+                            {t('footer-subtitle') || 'Partner with Ahmad Hassan Adv. at The Law Nexus for strategic corporate legal advisory, regulatory licensing, and cross-border transactions.'}
                         </p>
                     </div>
 
@@ -69,7 +69,7 @@ export default function Footer({ onContactClick }) {
                             The Law Nexus • Managing Partner
                         </div>
                         <p className="footer-about-text">
-                            {t('footer-about-text') || 'Premier corporate and commercial law practice in Pakistan specializing in Sino-Pak foreign investment, SECP compliance, PSX listing, CPEC projects, and high-stakes dispute resolution.'}
+                            {t('footer-about-text') || 'Premier corporate and commercial law chambers in Lahore, Pakistan specializing in Sino-Pak foreign investment, SECP compliance, PSX listing, CPEC projects, and high-stakes dispute resolution.'}
                         </p>
 
                         <div className="footer-trust-tags">
@@ -224,7 +224,7 @@ export default function Footer({ onContactClick }) {
                 {/* Footer Bottom Row */}
                 <div className="footer-bottom">
                     <div className="footer-copy-text">
-                        {t('footer-copy')}
+                        © 2026 The Law Nexus • Ahmad Hassan Adv. All Rights Reserved. (thelawnexus95.com)
                     </div>
 
                     <div className="social-links">
@@ -239,7 +239,7 @@ export default function Footer({ onContactClick }) {
                         <a 
                             href="https://wa.me/923134382949" 
                             target="_blank" 
-                            rel="noopener noreferrer"
+                            rel="noopener noreferrer" 
                             className="social-icon" 
                             aria-label="WhatsApp Hotline"
                             title="Chat on WhatsApp"
@@ -255,7 +255,7 @@ export default function Footer({ onContactClick }) {
                             <Phone size={18} />
                         </a>
                         <a 
-                            href={mapQueryUrl}
+                            href={mapQueryUrl} 
                             target="_blank" 
                             rel="noopener noreferrer" 
                             className="social-icon" 

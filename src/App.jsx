@@ -3,13 +3,12 @@ import Nav from './components/Nav';
 import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
+import PracticeAreas from './components/PracticeAreas';
 import Portfolio from './components/Portfolio';
 import InternationalClients from './components/InternationalClients';
-import PracticeAreas from './components/PracticeAreas';
 import Footer from './components/Footer';
 import ContactFloating from './components/ContactFloating';
 import ContactModal from './components/ContactModal';
-
 
 function App() {
   const [isContactOpen, setIsContactOpen] = useState(false);
@@ -24,12 +23,9 @@ function App() {
         <Hero />
         <About />
         <Services />
-
-        {/* Structured Container for Expandable Legal Highlights */}
-       
+        <PracticeAreas />
         <Portfolio />
         <InternationalClients />
-        <PracticeAreas />
       </main>
 
       <Footer onContactClick={openContact} />

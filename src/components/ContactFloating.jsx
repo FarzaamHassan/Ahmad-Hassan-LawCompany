@@ -109,10 +109,10 @@ function ContactFloating() {
                                 maxWidth: '440px'
                             }}>
                                 <div style={{ maxWidth: '200px', flex: '1 1 180px' }}>
-                                    <img src="/wechat-qr.png" alt="WeChat QR Code 1" style={{ width: '100%', borderRadius: '12px', boxShadow: '0 8px 30px rgba(0,0,0,0.3)' }} />
+                                    <img src="/wechat-qr.png" alt="Ahmad Hassan Adv. WeChat Corporate QR Code - The Law Nexus" loading="lazy" style={{ width: '100%', borderRadius: '12px', boxShadow: '0 8px 30px rgba(0,0,0,0.3)' }} />
                                 </div>
                                 <div style={{ maxWidth: '200px', flex: '1 1 180px' }}>
-                                    <img src="/wechat-qr-2.png" alt="WeChat QR Code 2" style={{ width: '100%', borderRadius: '12px', boxShadow: '0 8px 30px rgba(0,0,0,0.3)' }} />
+                                    <img src="/wechat-qr-2.png" alt="Ahmad Hassan Adv. Secondary WeChat QR Code - The Law Nexus" loading="lazy" style={{ width: '100%', borderRadius: '12px', boxShadow: '0 8px 30px rgba(0,0,0,0.3)' }} />
                                 </div>
                             </div>
 

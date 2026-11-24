@@ -196,7 +196,7 @@ export default function Portfolio() {
                                     <div className="portfolio-img-box">
                                         <img 
                                             src={item.img} 
-                                            alt={t(`port-${item.key}-title`)} 
+                                            alt={`${t(`port-${item.key}-title`)} — The Law Nexus Ahmad Hassan Adv.`} 
                                             loading="lazy"
                                             className="portfolio-real-image"
                                         />
@@ -312,7 +312,8 @@ export default function Portfolio() {
                             <div className="portfolio-modal-img">
                                 <img 
                                     src={selectedCase.img} 
-                                    alt={t(`port-${selectedCase.key}-title`)} 
+                                    alt={`${t(`port-${selectedCase.key}-title`)} — Ahmad Hassan Adv. Corporate Case Study`} 
+                                    loading="lazy"
                                 />
                             </div>
 

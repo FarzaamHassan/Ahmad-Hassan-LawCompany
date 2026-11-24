@@ -215,10 +215,11 @@ export const translations = {
         "nav-services": "Services",
         "nav-practice-areas": "Practice Areas",
         "nav-portfolio": "Portfolio",
+        "nav-international-clients": "International Clients",
         "nav-contact": "Contact",
 
         // Hero
-        "hero-badge": "Corporate Law Expert",
+        "hero-badge": "The Law Nexus • Corporate Law Chambers",
         "hero-title": "Ahmad Hassan Adv",
         "hero-subtitle": "Sino-Pakistani Corporate Law Expert",
         "hero-intro": "Specialized legal counsel navigating complex cross-border investments, joint ventures, and regulatory frameworks. Bridging Chinese enterprise and Pakistani corporate landscapes with uncompromising precision.",
@@ -227,15 +228,15 @@ export const translations = {
 
         // About
         "about-title": "Ahmad Hassan",
-        "about-subtitle": "Sino-Pakistani Corporate Law Expert",
+        "about-subtitle": "Sino-Pakistani Corporate Law Expert & Managing Partner",
         "about-exp-title": "Years Experience",
         "about-exp-val": "10+",
-        "about-p1": "Corporate and commercial lawyer specializing in Sino-Pakistani transactions, foreign investment, capital markets, SECP and PSX regulatory compliance, cross-border deals, and Chinese company legal matters in Pakistan.",
-        "about-p2": "Your Professional Needs Fully Covered.",
+        "about-p1": "Ahmad Hassan is an Advocate High Court and corporate lawyer in Pakistan, serving as the Managing Partner of The Law Nexus. He specializes in Sino-Pakistani cross-border corporate transactions, foreign direct investment (FDI), SECP and PSX regulatory compliance, customs litigation, and commercial dispute resolution.",
+        "about-p2": "Your Professional Corporate and Cross-Border Legal Needs Fully Covered.",
         
         // Services
-        "services-title": "Law Nexus Services",
-        "services-subtitle": "Expert legal advisory across all corporate sectors in Pakistan.",
+        "services-title": "The Law Nexus Legal Services",
+        "services-subtitle": "Expert corporate advisory and regulatory compliance across Pakistan's primary economic sectors.",
         
         "srv-mining-title": "Mines & Minerals Legal Services",
         "srv-mining-desc": "We provide specialist legal advisory, regulatory compliance, licensing, and transactional services across Pakistan's mines and minerals sector.",
@@ -384,10 +385,11 @@ export const translations = {
         "nav-services": "服务领域",
         "nav-practice-areas": "专业领域",
         "nav-portfolio": "项目经验",
+        "nav-international-clients": "国际客户",
         "nav-contact": "联系咨询",
 
         // Hero
-        "hero-badge": "企业法律专家",
+        "hero-badge": "The Law Nexus • 企业法务律所",
         "hero-title": "艾哈迈德·哈桑 律师",
         "hero-subtitle": "中巴企业法权专家",
         "hero-intro": "专注于复杂跨境投资、合资企业及监管框架的专业法律顾问。精准对接中国企业与巴基斯坦商业格局。",
@@ -396,15 +398,15 @@ export const translations = {
 
         // About
         "about-title": "艾哈迈德·哈桑",
-        "about-subtitle": "中巴企业法权专家",
+        "about-subtitle": "中巴企业法权专家 • The Law Nexus 管理合伙人",
         "about-exp-title": "从业经验",
         "about-exp-val": "10+ 年",
-        "about-p1": "擅长巴基斯坦和中国之间交易的企业和商业律师，专注于外国投资、资本市场、SECP 和 PSX 合规性等领域。",
-        "about-p2": "您的专业法律事务已全面覆盖。",
+        "about-p1": "艾哈迈德·哈桑律师是巴基斯坦高等法院出庭律师，担任 The Law Nexus 律师事务所管理合伙人，专注于巴基斯坦与中国跨境商事、外商直接投资、资本市场、SECP/PSX 合规及关税诉讼。",
+        "about-p2": "您的专业跨国商业法律事务已全面覆盖。",
 
         // Services
-        "services-title": "法律服务领域",
-        "services-subtitle": "覆盖巴基斯坦各企业部门的专业法律咨询。",
+        "services-title": "The Law Nexus 法律服务领域",
+        "services-subtitle": "覆盖巴基斯坦各企业部门的专业法律咨询与合规支持。",
         
         "srv-mining-title": "矿业与矿产法律服务",
         "srv-mining-desc": "我们为巴基斯坦矿业和矿产领域提供专业的法律咨询、合规审查及交易服务。",
@@ -553,10 +555,11 @@ export const translations = {
         "nav-services": "الخدمات",
         "nav-practice-areas": "مجالات الممارسة",
         "nav-portfolio": "أعمالنا",
+        "nav-international-clients": "العملاء الدوليين",
         "nav-contact": "تواصل معنا",
 
         // Hero
-        "hero-badge": "خبير قانون الشركات",
+        "hero-badge": "The Law Nexus • استشارات قانون الشركات",
         "hero-title": "المحامي أحمد حسن",
         "hero-subtitle": "خبير قانون الشركات الصيني والباكستاني",
         "hero-intro": "استشارات قانونية متخصصة توجه الاستثمارات العابرة للحدود، المشاريع المشتركة، والأطر التنظيمية المعقدة. نربط بين الشركات الصينية والقطاع التجاري الباكستاني بدقة متناهية.",
@@ -565,13 +568,15 @@ export const translations = {
 
         // About
         "about-title": "أحمد حسن",
-        "about-subtitle": "خبير قانون الشركات الصيني والباكستاني",
+        "about-subtitle": "خبير قانون الشركات والشريك الإداري في The Law Nexus",
         "about-exp-title": "سنوات الخبرة",
         "about-exp-val": "+10",
-        "about-p1": "محامٍ متخصص في شؤون الشركات والتعاملات التجارية الباكستانية الصينية، الاستثمار الأجنبي، أسواق المال، والامتثال التنظيمي لهيئة الأوراق المالية والبورصة في باكستان (SECP) وبورصة باكستان (PSX).",
+        "about-p1": "محامٍ لدى المحكمة العليا في باكستان والشريك الإداري في The Law Nexus، متخصص في شؤون الشركات والتعاملات التجارية الباكستانية الصينية، الاستثمار الأجنبي، والامتثال التنظيمي لـ SECP و PSX.",
         "about-p2": "تغطية كاملة لكافة احتياجاتك القانونية والمهنية.",
 
         // Services
+        "services-title": "خدمات The Law Nexus القانونية",
+        "services-subtitle": "استشارات قانونية متخصصة عبر جميع قطاعات الشركات في باكستان.",
         "services-title": "خدمات لاو نيكسوس",
         "services-subtitle": "استشارات قانونية متخصصة عبر جميع قطاعات الشركات في باكستان.",
         

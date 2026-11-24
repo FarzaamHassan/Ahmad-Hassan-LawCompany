@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://thelawnexus95.com/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://thelawnexus95.com/profile.png</image:loc>
+      <image:title>Ahmad Hassan Adv - Founder &amp; Managing Partner at The Law Nexus</image:title>
+      <image:caption>Ahmad Hassan Advocate High Court, Sino-Pakistani Corporate Law Expert in Lahore, Pakistan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://thelawnexus95.com/ahmad-hassan-about.jpg</image:loc>
+      <image:title>Ahmad Hassan Adv Lahore Chambers</image:title>
+      <image:caption>Ahmad Hassan Corporate Lawyer at The Law Nexus New Anarkali Lahore</image:caption>
+    </image:image>
+  </url>
+</urlset>
