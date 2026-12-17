@@ -17,7 +17,7 @@ function App() {
   const closeContact = () => setIsContactOpen(false);
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 overflow-x-hidden selection:bg-amber-100 selection:text-amber-900">
+    <div className="min-h-screen bg-white text-slate-900 overflow-x-clip selection:bg-amber-100 selection:text-amber-900">
       <Nav onContactClick={openContact} />
       <main>
         <Hero />

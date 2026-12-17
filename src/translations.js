@@ -274,6 +274,11 @@ export const translations = {
         "srv-litigation-desc": "Representing corporates and financial institutions in high-stakes commercial disputes.",
         "srv-view": "View details",
         "srv-close": "Close details",
+        "srv-sectors-label": "10 Specialized Practice Sectors",
+        "srv-col-num": "#",
+        "srv-col-service": "Corporate Legal Service",
+        "srv-col-action": "Scope",
+        "srv-dialog-scope": "Key Regulatory & Advisory Scope",
         "srv-litigation-full": "We represent corporates, directors, shareholders, and financial institutions in high-stakes commercial disputes before courts, tribunals, and regulatory forums across Pakistan. Our litigation practice is grounded in deep corporate and commercial law expertise, ensuring clients receive strategically sound and results-driven representation.\n\nShareholder & Director Disputes\nContractual & Commercial Disputes\nRegulatory & SECP Proceedings\nRecovery & Enforcement Actions\nForeign Investment Disputes\nWinding Up & Insolvency Proceedings",
 
         "srv-incorp-title": "Company Registration Services",
@@ -341,7 +346,6 @@ export const translations = {
         "intl-badge": "Global Cross-Border Reach",
         "intl-title": "International Clients & Partners",
         "intl-subtitle": "Trusted corporate counsel for state-owned enterprises, multinational conglomerates, and international investors expanding across Pakistan and Central Asia.",
-        "nav-international-clients": "International Clients",
 
         // Footer
         "footer-title": "Ready to scale your enterprise across borders?",
@@ -446,6 +450,11 @@ export const translations = {
         "srv-litigation-desc": "代表公司和金融机构处理重大商业纠纷。",
         "srv-view": "查看详情",
         "srv-close": "关闭详情",
+        "srv-sectors-label": "10 大核心企业法律部门",
+        "srv-col-num": "序号",
+        "srv-col-service": "企业法律服务",
+        "srv-col-action": "详情",
+        "srv-dialog-scope": "核心监管与咨询范围",
         "srv-litigation-full": "高院和法庭层面的投资争议及合同诉讼。\n\n股东与董事争议\n合同与商业争议\n监管与SECP诉讼程序\n追讨与执行诉讼\n外商投资争议\n清算与破产程序",
 
         "srv-incorp-title": "公司注册与建立",
@@ -513,7 +522,6 @@ export const translations = {
         "intl-badge": "跨国网络与全球视野",
         "intl-title": "国际客户与跨境合作实体",
         "intl-subtitle": "为拓展巴基斯坦及中亚业务的国有企业、跨国工业财团和跨国投资机构提供无可挑剔的合规与法务支持。",
-        "nav-international-clients": "国际客户",
 
         // Footer
         "footer-title": "准备好跨国扩展业务了吗？",
@@ -559,7 +567,7 @@ export const translations = {
         "nav-services": "الخدمات",
         "nav-practice-areas": "مجالات الممارسة",
         "nav-portfolio": "أعمالنا",
-        "nav-international-clients": "العملاء الدوليين",
+        "nav-international-clients": "العملاء الدوليون",
         "nav-contact": "تواصل معنا",
 
         // Hero
@@ -580,8 +588,6 @@ export const translations = {
 
         // Services
         "services-title": "خدمات The Law Nexus القانونية",
-        "services-subtitle": "استشارات قانونية متخصصة عبر جميع قطاعات الشركات في باكستان.",
-        "services-title": "خدمات لاو نيكسوس",
         "services-subtitle": "استشارات قانونية متخصصة عبر جميع قطاعات الشركات في باكستان.",
         
         "srv-mining-title": "الخدمات القانونية للمناجم والمعادن",
@@ -620,6 +626,11 @@ export const translations = {
         "srv-litigation-desc": "تمثيل الشركات والمؤسسات المالية في النزاعات التجارية رفيعة المستوى.",
         "srv-view": "عرض التفاصيل",
         "srv-close": "إغلاق التفاصيل",
+        "srv-sectors-label": "10 قطاعات قانونية متخصصة",
+        "srv-col-num": "#",
+        "srv-col-service": "الخدمة القانونية للشركات",
+        "srv-col-action": "النطاق",
+        "srv-dialog-scope": "نطاق الاستشارات والامتثال الرئيسي",
         "srv-litigation-full": "نمثل الشركات، المدراء، المساهمين، والمؤسسات المالية في النزاعات التجارية الكبرى أمام المحاكم والهيئات التنظيمية في باكستان.\n\nنزاعات المساهمين وأعضاء مجلس الإدارة\nالنزاعات التعاقدية والتجارية\nإجراءات هيئة الأوراق المالية والبورصة (SECP)\nقضايا التحصيل والإنفاذ\nنزاعات الاستثمار الأجنبي\nإجراءات التصفية والإفلاس",
 
         "srv-incorp-title": "خدمات تسجيل وتأسيس الشركات",
@@ -687,7 +698,6 @@ export const translations = {
         "intl-badge": "حضور عابر للحدود",
         "intl-title": "العملاء الدوليون والشركاء التجاريون",
         "intl-subtitle": "مستشار قانوني موثوق للشركات الحكومية والشركات العالمية متعددة الجنسيات والمستثمرين الدوليين في باكستان وآسيا الوسطى.",
-        "nav-international-clients": "العملاء الدوليون",
 
         // Footer
         "footer-title": "هل أنت مستعد لتوسيع أعمالك عبر الحدود؟",
