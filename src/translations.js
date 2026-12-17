@@ -272,6 +272,8 @@ export const translations = {
 
         "srv-litigation-title": "Corporate Litigation",
         "srv-litigation-desc": "Representing corporates and financial institutions in high-stakes commercial disputes.",
+        "srv-view": "View details",
+        "srv-close": "Close details",
         "srv-litigation-full": "We represent corporates, directors, shareholders, and financial institutions in high-stakes commercial disputes before courts, tribunals, and regulatory forums across Pakistan. Our litigation practice is grounded in deep corporate and commercial law expertise, ensuring clients receive strategically sound and results-driven representation.\n\nShareholder & Director Disputes\nContractual & Commercial Disputes\nRegulatory & SECP Proceedings\nRecovery & Enforcement Actions\nForeign Investment Disputes\nWinding Up & Insolvency Proceedings",
 
         "srv-incorp-title": "Company Registration Services",
@@ -442,6 +444,8 @@ export const translations = {
 
         "srv-litigation-title": "公司法务诉讼",
         "srv-litigation-desc": "代表公司和金融机构处理重大商业纠纷。",
+        "srv-view": "查看详情",
+        "srv-close": "关闭详情",
         "srv-litigation-full": "高院和法庭层面的投资争议及合同诉讼。\n\n股东与董事争议\n合同与商业争议\n监管与SECP诉讼程序\n追讨与执行诉讼\n外商投资争议\n清算与破产程序",
 
         "srv-incorp-title": "公司注册与建立",
@@ -614,6 +618,8 @@ export const translations = {
 
         "srv-litigation-title": "التقاضي في قضايا الشركات",
         "srv-litigation-desc": "تمثيل الشركات والمؤسسات المالية في النزاعات التجارية رفيعة المستوى.",
+        "srv-view": "عرض التفاصيل",
+        "srv-close": "إغلاق التفاصيل",
         "srv-litigation-full": "نمثل الشركات، المدراء، المساهمين، والمؤسسات المالية في النزاعات التجارية الكبرى أمام المحاكم والهيئات التنظيمية في باكستان.\n\nنزاعات المساهمين وأعضاء مجلس الإدارة\nالنزاعات التعاقدية والتجارية\nإجراءات هيئة الأوراق المالية والبورصة (SECP)\nقضايا التحصيل والإنفاذ\nنزاعات الاستثمار الأجنبي\nإجراءات التصفية والإفلاس",
 
         "srv-incorp-title": "خدمات تسجيل وتأسيس الشركات",

@@ -1,111 +1,84 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { useLanguage } from '../hooks/LanguageContext';
-import { Pickaxe, Leaf, CarFront, Zap, Ship, Calculator, Lightbulb, LineChart, Gavel, Building2, X } from 'lucide-react';
+import { X } from 'lucide-react';
+
+const SERVICE_KEYS = ['incorp', 'tax', 'customs', 'psx', 'litigation', 'ev', 'energy', 'mining', 'fertilizer', 'ip'];
 
 export default function Services() {
     const { t } = useLanguage();
-    const [selectedService, setSelectedService] = useState(null);
+    const [selected, setSelected] = useState(null);
+    const reduceMotion = useReducedMotion();
 
-    // Prevent body scroll when modal is open
+    // Lock page scroll and close on Escape while the details are open
     useEffect(() => {
-        if (selectedService) {
-            document.body.style.overflow = 'hidden';
-        } else {
+        if (!selected) return;
+        document.body.style.overflow = 'hidden';
+        const onKey = (e) => { if (e.key === 'Escape') setSelected(null); };
+        window.addEventListener('keydown', onKey);
+        return () => {
             document.body.style.overflow = 'auto';
-        }
-        return () => { document.body.style.overflow = 'auto'; };
-    }, [selectedService]);
+            window.removeEventListener('keydown', onKey);
+        };
+    }, [selected]);
 
-    const services = [
-        { icon: Building2, key: 'incorp', number: '01' },
-        { icon: Calculator, key: 'tax', number: '02' },
-        { icon: CarFront, key: 'ev', number: '03' },
-        { icon: Leaf, key: 'fertilizer', number: '04' },
-        { icon: Ship, key: 'customs', number: '05' },
-        { icon: Pickaxe, key: 'mining', number: '06' },
-        { icon: Zap, key: 'energy', number: '07' },
-        { icon: Lightbulb, key: 'ip', number: '08' },
-        { icon: LineChart, key: 'psx', number: '09' },
-        { icon: Gavel, key: 'litigation', number: '10' }
-    ];
-
-    const containerVariants = {
-        hidden: { opacity: 0 },
-        visible: {
-            opacity: 1,
-            transition: { staggerChildren: 0.1 }
-        }
-    };
-
-    const itemVariants = {
-        hidden: { opacity: 0, y: 30 },
-        visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
-    };
+    // Full text is "intro\n\nitem\nitem…"; older copies prefix items with "• "
+    const [intro, ...rest] = selected ? t(`srv-${selected}-full`).split('\n\n') : [];
+    const items = rest.join('\n').split('\n').map((l) => l.replace(/^•\s*/, '').trim()).filter(Boolean);
 
     return (
-        <section className="section-padding" id="services">
-            <div className="container">
-                <motion.div 
-                    className="text-center mb-5"
-                    initial={{ opacity: 0, y: 30 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6 }}
-                >
+        <section className="section-padding srv-section" id="services">
+            <div className="container srv-layout">
+                <header className="srv-head">
                     <h2 className="section-title">{t('services-title')}</h2>
-                    <p className="section-subtitle">{t('services-subtitle')}</p>
-                </motion.div>
+                    <p className="srv-lede">{t('services-subtitle')}</p>
+                </header>
 
-                <motion.div 
-                    className="services-grid"
-                    variants={containerVariants}
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true, margin: "-50px" }}
-                >
-                    {services.map((srv, idx) => (
-                        <motion.div 
-                            key={idx} 
-                            className="glass-card service-card" 
-                            variants={itemVariants}
-                            onClick={() => setSelectedService(srv)}
-                            style={{ cursor: 'pointer' }}
-                        >
-                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-                                <srv.icon size={40} className="card-icon" />
-                                <span style={{ fontSize: '1.2rem', fontWeight: 'bold', color: 'rgba(15, 23, 42, 0.15)' }}>{srv.number}</span>
-                            </div>
-                            <h3>{t(`srv-${srv.key}-title`)}</h3>
-                            <p className="text-muted">{t(`srv-${srv.key}-desc`)}</p>
-                            <span style={{ display: 'block', marginTop: '15px', color: 'var(--accent-gold)', fontSize: '0.85rem', fontWeight: '600' }}>Read More →</span>
-                        </motion.div>
+                <ul className="srv-list">
+                    {SERVICE_KEYS.map((key) => (
+                        <li key={key} className="srv-row">
+                            <h3 className="srv-title">
+                                <button type="button" className="srv-open" onClick={() => setSelected(key)} aria-haspopup="dialog">
+                                    {t(`srv-${key}-title`)}
+                                </button>
+                            </h3>
+                            <p className="srv-desc">{t(`srv-${key}-desc`)}</p>
+                            <span className="srv-more" aria-hidden="true">{t('srv-view')}</span>
+                        </li>
                     ))}
-                </motion.div>
+                </ul>
             </div>
 
             <AnimatePresence>
-                {selectedService && (
-                    <motion.div 
+                {selected && (
+                    <motion.div
                         className="modal-overlay"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        onClick={() => setSelectedService(null)}
+                        onClick={() => setSelected(null)}
                     >
-                        <motion.div 
-                            className="modal-content"
-                            initial={{ y: 50, scale: 0.95, opacity: 0 }}
-                            animate={{ y: 0, scale: 1, opacity: 1 }}
-                            exit={{ y: 20, scale: 0.95, opacity: 0 }}
+                        <motion.div
+                            className="modal-content srv-dialog"
+                            role="dialog"
+                            aria-modal="true"
+                            aria-labelledby="srv-dialog-title"
+                            initial={reduceMotion ? false : { y: 24, opacity: 0 }}
+                            animate={{ y: 0, opacity: 1 }}
+                            exit={reduceMotion ? { opacity: 0 } : { y: 12, opacity: 0 }}
+                            transition={{ duration: 0.25 }}
                             onClick={(e) => e.stopPropagation()}
                         >
-                            <button className="modal-close" onClick={() => setSelectedService(null)}>
-                                <X size={30} />
+                            <button className="modal-close" onClick={() => setSelected(null)} aria-label={t('srv-close')} autoFocus>
+                                <X size={22} />
                             </button>
-                            <selectedService.icon size={50} style={{ color: 'var(--accent-gold)', marginBottom: '20px' }} />
-                            <h3>{t(`srv-${selectedService.key}-title`)}</h3>
-                            <pre>{t(`srv-${selectedService.key}-full`)}</pre>
+                            <h3 id="srv-dialog-title">{t(`srv-${selected}-title`)}</h3>
+                            <p className="srv-dialog-intro">{intro}</p>
+                            {items.length > 0 && (
+                                <ul className="srv-dialog-list">
+                                    {items.map((item) => <li key={item}>{item}</li>)}
+                                </ul>
+                            )}
                         </motion.div>
                     </motion.div>
                 )}

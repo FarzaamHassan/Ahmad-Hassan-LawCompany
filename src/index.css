@@ -695,51 +695,177 @@ img {
 }
 
 /* --- Services / The Nexus Section --- */
-.services-grid {
+/* Heading column beside an index of services; each row opens its details */
+.srv-layout {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 4rem;
+    align-items: start;
 }
 
-.service-card {
-    padding: 2.25rem 1.75rem;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: var(--border-radius);
-    box-shadow: var(--card-shadow);
-    transition: var(--transition-smooth);
+.srv-head .section-title {
+    overflow-wrap: break-word;
+    min-width: 0;
+}
+
+.srv-lede {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-muted);
+    max-width: 36ch;
+    margin: 0;
+}
+
+.srv-list {
+    border-top: 1px solid var(--glass-border);
+}
+
+.srv-row {
     position: relative;
-    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 2rem;
+    align-items: center;
+    padding: 1.6rem 1rem;
+    border-bottom: 1px solid var(--glass-border);
+    transition: background-color var(--transition-fast);
 }
 
-.service-card:hover {
-    transform: translateY(-6px);
-    border-color: rgba(180, 131, 44, 0.35);
-    box-shadow: var(--card-shadow-hover);
+.srv-row:hover {
+    background-color: var(--bg-subtle);
 }
 
-.card-icon {
-    color: var(--accent-gold);
-    margin-bottom: 1.25rem;
-    transition: var(--transition-smooth);
+.srv-row:active {
+    background-color: var(--accent-gold-light);
 }
 
-.service-card:hover .card-icon {
-    transform: scale(1.1);
+.srv-row:focus-within {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: -2px;
+}
+
+.srv-title {
+    grid-column: 1;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 0.4rem;
+}
+
+.srv-open {
+    font: inherit;
+    color: var(--text-primary);
+    background: none;
+    border: 0;
+    padding: 0;
+    text-align: start;
+    cursor: pointer;
+    /* underline that draws in on hover */
+    background-image: linear-gradient(var(--accent-gold), var(--accent-gold));
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 2px;
+    transition: background-size var(--transition-smooth);
+}
+
+[dir="rtl"] .srv-open {
+    background-position: 100% 100%;
+}
+
+/* the whole row is the click target */
+.srv-open::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.srv-open:focus-visible {
+    outline: none;
+}
+
+.srv-row:hover .srv-open,
+.srv-open:focus-visible {
+    background-size: 100% 2px;
+}
+
+.srv-desc {
+    grid-column: 1;
+    margin: 0;
+    max-width: 60ch;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.srv-more {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    white-space: nowrap;
+    transition: color var(--transition-fast);
+}
+
+.srv-row:hover .srv-more,
+.srv-row:focus-within .srv-more {
     color: var(--accent-gold-hover);
 }
 
-.service-card h3 {
-    font-size: 1.2rem;
-    color: #0f172a;
-    margin-bottom: 0.75rem;
-    font-weight: 700;
+/* Service details popup */
+.srv-dialog h3 {
+    padding-inline-end: 48px;
 }
 
-.service-card p {
-    font-size: 0.92rem;
-    color: var(--text-muted);
-    line-height: 1.6;
+.srv-dialog-intro {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+    margin-bottom: 1.75rem;
+}
+
+.srv-dialog-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.srv-dialog-list li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--glass-border);
+    color: var(--text-primary);
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .srv-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .srv-row {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1.35rem 0;
+    }
+
+    .srv-more {
+        grid-column: 1;
+        grid-row: auto;
+        margin-top: 0.6rem;
+    }
+
+    .srv-dialog-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .srv-row,
+    .srv-open,
+    .srv-more {
+        transition: none;
+    }
 }
 
 /* --- Modals (Light Luxury Theme) --- */
@@ -801,14 +927,6 @@ img {
     color: #0f172a;
     margin-bottom: 20px;
     padding-right: 40px;
-}
-
-.modal-content pre {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    white-space: pre-wrap;
-    font-size: 1rem;
-    line-height: 1.8;
-    color: #334155;
 }
 
 /* --- Portfolio Carousel Section (White Theme) --- */
