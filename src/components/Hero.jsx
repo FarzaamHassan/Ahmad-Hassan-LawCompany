@@ -15,7 +15,7 @@ export default function Hero() {
                 transition={{ duration: 1, delay: 0.2 }}
             >
                 <div className="badge">{t('hero-badge')} <span className="glow-dot"></span></div>
-                <h1>Corporate Lawyer in Lahore for Companies, SECP and Business Matters</h1>
+                <h1>{t('hero-title')}</h1>
                 <p className="sub-headline" style={{ marginBottom: '1.5rem', fontWeight: '600', color: 'var(--accent-gold)' }}>
                     {t('hero-subtitle')}
                 </p>
