@@ -8,8 +8,8 @@
 
 //         // Hero
 //         "hero-badge": "Corporate Law Expert",
-//         "hero-title": "Ahmad Hassan Adv",
-//         "hero-subtitle": "Ahmad Hassan Adv. — Company registration, SECP compliance, corporate advisory and commercial litigation.",
+//         "hero-title": "Corporate Lawyer in Lahore",
+//         "hero-subtitle": "Ahmad Hassan Adv. — Company registration, SECP compliance and business legal matters.",
 //         "hero-intro": "We help local and overseas clients register companies in Pakistan, stay SECP compliant, and handle corporate and commercial legal matters with clear, practical advice.",
 //         "hero-btn-portfolio": "View Portfolio",
 //         "hero-btn-contact": "Start a Conversation",
@@ -113,8 +113,8 @@
 //         "nav-contact": "联系咨询",
 
 //         "hero-badge": "企业法律专家",
-//         "hero-title": "艾哈迈德·哈桑 律师",
-//         "hero-subtitle": "艾哈迈德·哈桑律师 — 巴基斯坦公司注册、SECP合规、企业法律顾问与商事诉讼。",
+//         "hero-title": "拉合尔企业律师",
+//         "hero-subtitle": "艾哈迈德·哈桑律师 — 巴基斯坦公司注册、SECP合规与企业法律事务。",
 //         "hero-btn-portfolio": "查看项目",
 //         "hero-btn-contact": "开始咨询",
 
@@ -220,8 +220,8 @@ export const translations = {
 
         // Hero
         "hero-badge": "The Law Nexus • Corporate Law Chambers",
-        "hero-title": "Ahmad Hassan Adv",
-        "hero-subtitle": "Ahmad Hassan Adv. — Company registration, SECP compliance, corporate advisory and commercial litigation.",
+        "hero-title": "Corporate Lawyer in Lahore",
+        "hero-subtitle": "Ahmad Hassan Adv. — Company registration, SECP compliance and business legal matters.",
         "hero-intro": "We help local and overseas clients register companies in Pakistan, stay SECP compliant, and handle corporate and commercial legal matters with clear, practical advice.",
         "hero-btn-portfolio": "View Portfolio",
         "hero-btn-contact": "Start a Conversation",
@@ -396,8 +396,8 @@ export const translations = {
 
         // Hero
         "hero-badge": "The Law Nexus • 企业法务律所",
-        "hero-title": "艾哈迈德·哈桑 律师",
-        "hero-subtitle": "艾哈迈德·哈桑律师 — 巴基斯坦公司注册、SECP合规、企业法律顾问与商事诉讼。",
+        "hero-title": "拉合尔企业律师",
+        "hero-subtitle": "艾哈迈德·哈桑律师 — 巴基斯坦公司注册、SECP合规与企业法律事务。",
         "hero-intro": "我们帮助本地及海外客户在巴基斯坦注册公司、保持SECP合规，并处理企业与商事法律事务，提供清晰务实的法律意见。",
         "hero-btn-portfolio": "查看项目",
         "hero-btn-contact": "开始咨询",
@@ -572,8 +572,8 @@ export const translations = {
 
         // Hero
         "hero-badge": "The Law Nexus • استشارات قانون الشركات",
-        "hero-title": "المحامي أحمد حسن",
-        "hero-subtitle": "المحامي أحمد حسن — تسجيل الشركات والامتثال لـ SECP واستشارات الشركات والتقاضي التجاري.",
+        "hero-title": "محامي شركات في لاهور",
+        "hero-subtitle": "المحامي أحمد حسن — تسجيل الشركات والامتثال لـ SECP وشؤون الأعمال القانونية.",
         "hero-intro": "نساعد العملاء المحليين والأجانب على تسجيل الشركات في باكستان والامتثال لـ SECP ومعالجة شؤون الشركات والتجارة بمشورة واضحة وعملية.",
         "hero-btn-portfolio": "عرض الأعمال",
         "hero-btn-contact": "ابدأ المحادثة",

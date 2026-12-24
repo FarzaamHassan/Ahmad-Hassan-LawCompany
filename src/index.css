@@ -506,7 +506,9 @@ img {
 }
 
 .hero h1 {
-    font-size: clamp(2.8rem, 5.5vw, 5rem);
+    font-size: clamp(2.4rem, 5.5vw, 5rem);
+    line-height: 1.15;
+    text-wrap: balance;
     font-weight: 800;
     margin-bottom: 1rem;
     color: #0f172a;
