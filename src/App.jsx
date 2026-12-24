@@ -6,6 +6,8 @@ import Services from './components/Services';
 import PracticeAreas from './components/PracticeAreas';
 import Portfolio from './components/Portfolio';
 import InternationalClients from './components/InternationalClients';
+import LegalUpdatesSection from './components/LegalUpdatesSection';
+import LegalUpdatesBanner from './components/LegalUpdatesBanner';
 import Footer from './components/Footer';
 import ContactFloating from './components/ContactFloating';
 import ContactModal from './components/ContactModal';
@@ -26,9 +28,11 @@ function App() {
         <PracticeAreas />
         <Portfolio />
         <InternationalClients />
+        <LegalUpdatesSection />
       </main>
 
       <Footer onContactClick={openContact} />
+      <LegalUpdatesBanner />
       <ContactFloating />
       <ContactModal isOpen={isContactOpen} onClose={closeContact} />
     </div>
