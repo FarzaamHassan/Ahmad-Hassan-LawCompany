@@ -2,19 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://thelawnexus95.com/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.thelawnexus95.com/</loc>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
-      <image:loc>https://thelawnexus95.com/profile.png</image:loc>
+      <image:loc>https://www.thelawnexus95.com/profile.png</image:loc>
       <image:title>Ahmad Hassan Adv - Founder &amp; Managing Partner at The Law Nexus</image:title>
       <image:caption>Ahmad Hassan Advocate High Court, Sino-Pakistani Corporate Law Expert in Lahore, Pakistan</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://thelawnexus95.com/ahmad-hassan-about.jpg</image:loc>
+      <image:loc>https://www.thelawnexus95.com/ahmad-hassan-about.jpg</image:loc>
       <image:title>Ahmad Hassan Adv Lahore Chambers</image:title>
       <image:caption>Ahmad Hassan Corporate Lawyer at The Law Nexus New Anarkali Lahore</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.thelawnexus95.com/legal-updates-2027/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.thelawnexus95.com/legal-updates/company-registration-pakistan-chinese-overseas-investors/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.thelawnexus95.com/legal-updates/secp-book-entry-shares-unlisted-companies/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.thelawnexus95.com/legal-updates/ubo-form-19-pakistan-secp/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.thelawnexus95.com/legal-updates/ifrs-18-pakistan-2027-secp/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

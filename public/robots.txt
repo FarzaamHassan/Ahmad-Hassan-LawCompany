@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thelawnexus95.com/sitemap.xml
-Host: https://thelawnexus95.com
+Sitemap: https://www.thelawnexus95.com/sitemap.xml
